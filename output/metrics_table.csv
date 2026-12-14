@@ -1,0 +1,64 @@
+split,features,model,roc_auc,pr_auc,f1,n_train,n_test
+random,combined,Random Forest,0.9501,0.9829,0.9406,1631,408
+random,combined,HistGradientBoosting,0.9254,0.9693,0.9281,1631,408
+random,combined,Logistic Regression,0.8747,0.9363,0.9231,1631,408
+random,descriptors,Random Forest,0.9114,0.9674,0.9185,1631,408
+random,descriptors,HistGradientBoosting,0.8893,0.9548,0.9029,1631,408
+random,descriptors,Logistic Regression,0.8727,0.9501,0.8663,1631,408
+random,fingerprints,Random Forest,0.9397,0.9777,0.9441,1631,408
+random,fingerprints,HistGradientBoosting,0.9247,0.9682,0.9307,1631,408
+random,fingerprints,Logistic Regression,0.871,0.9348,0.9262,1631,408
+scaffold,combined,Random Forest,0.8746,0.8872,0.8103,1631,408
+scaffold,combined,HistGradientBoosting,0.8482,0.8527,0.7984,1631,408
+scaffold,combined,Logistic Regression,0.7757,0.7574,0.775,1631,408
+scaffold,descriptors,Random Forest,0.8302,0.8364,0.7984,1631,408
+scaffold,descriptors,Logistic Regression,0.8054,0.8003,0.7872,1631,408
+scaffold,descriptors,HistGradientBoosting,0.8039,0.7929,0.7904,1631,408
+scaffold,fingerprints,Random Forest,0.8502,0.8648,0.7992,1631,408
+scaffold,fingerprints,HistGradientBoosting,0.796,0.8152,0.7695,1631,408
+scaffold,fingerprints,Logistic Regression,0.7661,0.7492,0.7617,1631,408
+scaffold_shuffled_s0,combined,HistGradientBoosting,0.8499,0.9467,0.895,1631,408
+scaffold_shuffled_s0,combined,Random Forest,0.8352,0.9398,0.8997,1631,408
+scaffold_shuffled_s0,combined,Logistic Regression,0.7891,0.9169,0.8545,1631,408
+scaffold_shuffled_s0,descriptors,Random Forest,0.7697,0.9041,0.8839,1631,408
+scaffold_shuffled_s0,descriptors,HistGradientBoosting,0.7432,0.8885,0.8767,1631,408
+scaffold_shuffled_s0,descriptors,Logistic Regression,0.7345,0.8912,0.8091,1631,408
+scaffold_shuffled_s0,fingerprints,Random Forest,0.8401,0.9416,0.9007,1631,408
+scaffold_shuffled_s0,fingerprints,HistGradientBoosting,0.8258,0.9359,0.8882,1631,408
+scaffold_shuffled_s0,fingerprints,Logistic Regression,0.786,0.9152,0.8536,1631,408
+scaffold_shuffled_s1,combined,Random Forest,0.8738,0.965,0.9163,1631,408
+scaffold_shuffled_s1,combined,HistGradientBoosting,0.8655,0.9544,0.9253,1631,408
+scaffold_shuffled_s1,combined,Logistic Regression,0.7539,0.9147,0.8922,1631,408
+scaffold_shuffled_s1,descriptors,HistGradientBoosting,0.821,0.9447,0.9134,1631,408
+scaffold_shuffled_s1,descriptors,Logistic Regression,0.8202,0.9479,0.8834,1631,408
+scaffold_shuffled_s1,descriptors,Random Forest,0.8196,0.9397,0.919,1631,408
+scaffold_shuffled_s1,fingerprints,Random Forest,0.8505,0.954,0.9262,1631,408
+scaffold_shuffled_s1,fingerprints,HistGradientBoosting,0.836,0.9361,0.9181,1631,408
+scaffold_shuffled_s1,fingerprints,Logistic Regression,0.7435,0.912,0.8839,1631,408
+scaffold_shuffled_s2,combined,Random Forest,0.8527,0.9456,0.9058,1631,408
+scaffold_shuffled_s2,combined,Logistic Regression,0.8236,0.9262,0.8781,1631,408
+scaffold_shuffled_s2,combined,HistGradientBoosting,0.8233,0.9388,0.8844,1631,408
+scaffold_shuffled_s2,descriptors,Random Forest,0.7944,0.9248,0.8889,1631,408
+scaffold_shuffled_s2,descriptors,HistGradientBoosting,0.7868,0.922,0.8824,1631,408
+scaffold_shuffled_s2,descriptors,Logistic Regression,0.7854,0.9253,0.8431,1631,408
+scaffold_shuffled_s2,fingerprints,Random Forest,0.8723,0.9558,0.9065,1631,408
+scaffold_shuffled_s2,fingerprints,HistGradientBoosting,0.8234,0.9425,0.8767,1631,408
+scaffold_shuffled_s2,fingerprints,Logistic Regression,0.8177,0.9227,0.8777,1631,408
+scaffold_shuffled_s3,combined,Random Forest,0.8879,0.9634,0.931,1631,408
+scaffold_shuffled_s3,combined,HistGradientBoosting,0.8551,0.9539,0.9127,1631,408
+scaffold_shuffled_s3,combined,Logistic Regression,0.8132,0.9284,0.8947,1631,408
+scaffold_shuffled_s3,descriptors,HistGradientBoosting,0.8272,0.935,0.8879,1631,408
+scaffold_shuffled_s3,descriptors,Random Forest,0.8239,0.931,0.9219,1631,408
+scaffold_shuffled_s3,descriptors,Logistic Regression,0.7586,0.9038,0.8061,1631,408
+scaffold_shuffled_s3,fingerprints,Random Forest,0.8615,0.947,0.9267,1631,408
+scaffold_shuffled_s3,fingerprints,HistGradientBoosting,0.8416,0.9377,0.9066,1631,408
+scaffold_shuffled_s3,fingerprints,Logistic Regression,0.8127,0.9265,0.8968,1631,408
+scaffold_shuffled_s4,combined,HistGradientBoosting,0.8792,0.9496,0.8852,1631,408
+scaffold_shuffled_s4,combined,Random Forest,0.8605,0.9351,0.8941,1631,408
+scaffold_shuffled_s4,combined,Logistic Regression,0.8007,0.91,0.8428,1631,408
+scaffold_shuffled_s4,descriptors,Logistic Regression,0.826,0.923,0.8412,1631,408
+scaffold_shuffled_s4,descriptors,Random Forest,0.8193,0.9264,0.8871,1631,408
+scaffold_shuffled_s4,descriptors,HistGradientBoosting,0.7733,0.9082,0.853,1631,408
+scaffold_shuffled_s4,fingerprints,Random Forest,0.8527,0.9377,0.8916,1631,408
+scaffold_shuffled_s4,fingerprints,HistGradientBoosting,0.8294,0.9338,0.8655,1631,408
+scaffold_shuffled_s4,fingerprints,Logistic Regression,0.7954,0.9076,0.8486,1631,408

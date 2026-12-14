@@ -1,0 +1,10 @@
+features,model,mean,std,min,max
+combined,Random Forest,0.862,0.02,0.835,0.888
+combined,HistGradientBoosting,0.855,0.021,0.823,0.879
+fingerprints,Random Forest,0.855,0.012,0.84,0.872
+fingerprints,HistGradientBoosting,0.831,0.007,0.823,0.842
+descriptors,Random Forest,0.805,0.023,0.77,0.824
+combined,Logistic Regression,0.796,0.027,0.754,0.824
+fingerprints,Logistic Regression,0.791,0.03,0.744,0.818
+descriptors,HistGradientBoosting,0.79,0.035,0.743,0.827
+descriptors,Logistic Regression,0.785,0.039,0.734,0.826
